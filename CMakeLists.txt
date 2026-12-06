@@ -20,6 +20,7 @@ build_lib(
     model/broadcast-consumer.cc
     model/broadcast-provider.cc
     model/cotas.cc
+    model/edge-node.cc
     model/encapsulated-coap.cc
     model/generic-server.cc
   HEADER_FILES
@@ -32,6 +33,7 @@ build_lib(
     model/broadcast-consumer.h
     model/broadcast-provider.h
     model/cotas.h
+    model/edge-node.h
     model/encapsulated-coap.h
     model/generic-server.h
   LIBRARIES_TO_LINK 

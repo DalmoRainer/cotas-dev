@@ -19,6 +19,8 @@ set(base_examples
     casaInteligente_40
     broadcast_70
     casaInteligente_50
+    casaInteligente_borda
+    casaInteligente_borda_02
 )
 
 foreach(
